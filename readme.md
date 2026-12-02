@@ -91,6 +91,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [ConvertX](https://convertx.site) - Free in-browser video-to-audio converter that extracts high-quality 320kbps MP3 or lossless 16-bit WAV entirely client-side with WebAssembly; no upload, no sign-up.
 - [KBLimit](https://kblimit.com/) - Free browser-local image compressor, HEIC converter (via locally bundled `libheif-js` WebAssembly), and binary EXIF metadata scrubber targeting exact KB limits with zero server uploads.
 - [Free Image Compressor](https://free-image-compressor.web-free.site/) - Batch image compressor and converter running client-side with jSquash WebAssembly codecs (MozJPEG, WebP, AVIF, JPEG XL, OxiPNG), with resizing and ZIP download; images are not uploaded.
+- [COOP/COEP Header Checker](https://evonx.ai/tools/cross-origin-isolation-checker) - Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.
 
 
 ### Frameworks
