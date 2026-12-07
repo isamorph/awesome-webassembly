@@ -94,6 +94,8 @@ A curation of WebAssembly resources, projects, and communities.
 - [COOP/COEP Header Checker](https://evonx.ai/tools/cross-origin-isolation-checker) - Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.
 
 
+- [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF editor, Discord/Slack compressor (gifsicle-wasm), background remover, and WebCodecs MP4/WebP converter with zero uploads.
+
 ### Frameworks
 
 - [Blazor](https://blazor.net/) - .NET web framework running on WebAssembly.
