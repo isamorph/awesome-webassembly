@@ -39,6 +39,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [Provably-Safe Multilingual Software Sandboxing using WebAssembly](https://www.usenix.org/system/files/sec22-bosamiya.pdf) - Jay Bosamiya, Wen Shih Lim, and Bryan Parno, 2022.
 - [Wasabi: A Framework for Dynamically Analyzing WebAssembly](https://software-lab.org/publications/asplos2019_Wasabi.pdf) - Daniel Lehmann and Michael Pradel, 2019.
 - [Bringing the Web up to Speed with WebAssembly](https://github.com/WebAssembly/spec/blob/main/papers/pldi2017.pdf) - Andreas Haas, Andreas Rossberg, Derek L. Schuff, Ben L. Titzer, Michael Holman, Dan Gohman, Luke Wagner, Alon Zakai, JF Bastien, 2017.
+- [Building an Open-Source 16.7M-Block 3D Voxel Browser MMO with C++20/WASM, React Three Fiber, and Go](https://dev.to/metacubegames/building-an-open-source-167m-block-3d-voxel-browser-mmo-with-c20wasm-react-three-fiber-and-go-216e) - Metacube Games, 2026.
 
 ### Books
 
