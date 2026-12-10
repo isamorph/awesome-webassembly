@@ -80,7 +80,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [Wabt](https://github.com/WebAssembly/wabt) - WebAssembly binary tolkit.
 - [WASI](https://github.com/WebAssembly/WASI) - WebAssembly system interface.
 - [Vedaksha](https://github.com/arthiqlabs/vedaksha) - Rust astronomical ephemeris and Vedic computation library shipping a zero-data WebAssembly package for browsers and edge runtimes.
-- [SpriteStudio Player for wgpu](https://github.com/cri-middleware/SSPlayerForWgpu) - Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a `<ss-player-webgpu>` element). [SpriteStudio](https://www.webtech.co.jp/eng/spritestudio/) is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.
+- [SpriteStudio Player for wgpu](https://github.com/cri-middleware/SSPlayerForWgpu) - Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a `<ss-player-webgpu>` element).
 
 ### Tools
 
@@ -93,8 +93,6 @@ A curation of WebAssembly resources, projects, and communities.
 - [KBLimit](https://kblimit.com/) - Free browser-local image compressor, HEIC converter (via locally bundled `libheif-js` WebAssembly), and binary EXIF metadata scrubber targeting exact KB limits with zero server uploads.
 - [Free Image Compressor](https://free-image-compressor.web-free.site/) - Batch image compressor and converter running client-side with jSquash WebAssembly codecs (MozJPEG, WebP, AVIF, JPEG XL, OxiPNG), with resizing and ZIP download; images are not uploaded.
 - [COOP/COEP Header Checker](https://evonx.ai/tools/cross-origin-isolation-checker) - Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.
-
-
 - [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF editor, Discord/Slack compressor (gifsicle-wasm), background remover, and WebCodecs MP4/WebP converter with zero uploads.
 
 ### Frameworks
