@@ -100,6 +100,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [Blazor](https://blazor.net/) - .NET web framework running on WebAssembly.
 - [Yew](https://yew.rs/) - Rust framework for building web applications using WebAssembly.
 - [Leptos](https://github.com/leptos-rs/leptos) - Full-stack Rust framework for WebAssembly web apps.
+- [Parallax](https://github.com/xuckless/parallax) - Rust GPUI apps in the browser on WebGPU or WebGL2, the same code as on desktop and mobile.
 
 ## Communities
 
