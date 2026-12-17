@@ -98,6 +98,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [VeilPress](https://lukaslabs.top/veilpress/) - Client-side forensic PDF redaction, self-hosted Tesseract WebAssembly OCR, Auto-PII scrubbing, and Bates exhibit stamping running 100% locally in browser RAM with zero uploads.
 - [ZeroLog Proxy Converter](https://github.com/ZerologCH/proxy-converter) - In-browser Rust/WebAssembly reverse proxy, API gateway, and Kubernetes Ingress/Gateway API config converter supporting 12 platforms (including NGINX, HAProxy, Caddy, Traefik, Envoy, Kong, APISIX, F5 BIG-IP, and NetScaler) with security-loss diagnostics.
 - [takhrij](https://codercor.github.io/takhrij/) - Offline Rust-to-WebAssembly verification engine for Arabic scriptural citations (Quranic ayat, canonical hadith, and fabricated attribution advisories) compiled into a ~4.0 MB `.wasm` binary running 100% client-side.
+- [LocalFileKit](https://www.getlocalfilekit.com/) - Free in-browser file toolkit whose video compression, video-to-GIF and audio extraction run on a self-hosted ffmpeg.wasm, alongside image and PDF tools; files stay on the device and nothing is uploaded.
 
 ### Frameworks
 
