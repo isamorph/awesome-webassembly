@@ -82,6 +82,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [Vedaksha](https://github.com/arthiqlabs/vedaksha) - Rust astronomical ephemeris and Vedic computation library shipping a zero-data WebAssembly package for browsers and edge runtimes.
 - [SpriteStudio Player for wgpu](https://github.com/cri-middleware/SSPlayerForWgpu) - Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a `<ss-player-webgpu>` element).
 - [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Rust library for Bitcoin wallets, also shipped as a WebAssembly module on npm (`@btcmigrationkit/wasm`), that classifies addresses and outputs under BIP 362 by whether the chain already shows their public key.
+- [PDF Bastion](https://github.com/pdfbastion/pdfbastion) - TypeScript library that merges, redacts, signs, compresses and renders PDFs in the browser and Node.js, running PDFium and the jSquash image codecs as WebAssembly in workers, with Tesseract OCR as an optional package.
 
 ### Tools
 
