@@ -101,6 +101,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [LocalFileKit](https://www.getlocalfilekit.com/) - Free in-browser file toolkit whose video compression, video-to-GIF and audio extraction run on a self-hosted ffmpeg.wasm, alongside image and PDF tools; files stay on the device and nothing is uploaded.
 
 - [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local audio pitch (±12 st, -31.77 ct A432 Hz) and pitch-locked BPM (0.50x–2.00x) studio running Signalsmith Stretch WebAssembly in an AudioWorklet with local WAV/MP3 export and zero server uploads.
+- [Qiayan PDF Password Protection](https://tools.qiayanai.com/tools/protect-pdf/) - Sets an opening password on a PDF in the browser using qpdf compiled to WebAssembly.
 
 ### Frameworks
 
