@@ -100,6 +100,8 @@ A curation of WebAssembly resources, projects, and communities.
 - [takhrij](https://codercor.github.io/takhrij/) - Offline Rust-to-WebAssembly verification engine for Arabic scriptural citations (Quranic ayat, canonical hadith, and fabricated attribution advisories) compiled into a ~4.0 MB `.wasm` binary running 100% client-side.
 - [LocalFileKit](https://www.getlocalfilekit.com/) - Free in-browser file toolkit whose video compression, video-to-GIF and audio extraction run on a self-hosted ffmpeg.wasm, alongside image and PDF tools; files stay on the device and nothing is uploaded.
 
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local audio pitch (±12 st, -31.77 ct A432 Hz) and pitch-locked BPM (0.50x–2.00x) studio running Signalsmith Stretch WebAssembly in an AudioWorklet with local WAV/MP3 export and zero server uploads.
+
 ### Frameworks
 
 - [Blazor](https://blazor.net/) - .NET web framework running on WebAssembly.
