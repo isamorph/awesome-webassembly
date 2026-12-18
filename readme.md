@@ -71,6 +71,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [WAVM](https://github.com/WAVM/WAVM) - WebAssembly virtual machine.
 - [Wasm3](https://github.com/wasm3/wasm3) - Small, fast WebAssembly interpreter.
 - [Wasmer](https://wasmer.io/) - WebAssembly runtime for desktop, cloud, and edge.
+- [Forkwake](https://github.com/nazeeh111/Forkwake) - Closed local runtime that captures portable JavaScript and WebAssembly continuation cuts at named decisions to branch alternate outcomes.
 
 ### Libraries
 
