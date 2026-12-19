@@ -105,6 +105,8 @@ A curation of WebAssembly resources, projects, and communities.
 - [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local audio pitch (±12 st, -31.77 ct A432 Hz) and pitch-locked BPM (0.50x–2.00x) studio running Signalsmith Stretch WebAssembly in an AudioWorklet with local WAV/MP3 export and zero server uploads.
 - [Qiayan PDF Password Protection](https://tools.qiayanai.com/tools/protect-pdf/) - Sets an opening password on a PDF in the browser using qpdf compiled to WebAssembly.
 
+- [Appbooks](https://oktaspot.com/appbooks/) - Turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Its book engine is a Rust module compiled to WebAssembly that runs in the browser, and report files are not uploaded. Closed source; free for one period at a time.
+
 ### Frameworks
 
 - [Blazor](https://blazor.net/) - .NET web framework running on WebAssembly.
