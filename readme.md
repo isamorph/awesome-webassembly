@@ -104,6 +104,7 @@ A curation of WebAssembly resources, projects, and communities.
 
 - [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local audio pitch (±12 st, -31.77 ct A432 Hz) and pitch-locked BPM (0.50x–2.00x) studio running Signalsmith Stretch WebAssembly in an AudioWorklet with local WAV/MP3 export and zero server uploads.
 - [Qiayan PDF Password Protection](https://tools.qiayanai.com/tools/protect-pdf/) - Sets an opening password on a PDF in the browser using qpdf compiled to WebAssembly.
+- [TheFaceRatio](https://thefaceratio.com/) - Free client-side 478-landmark MediaPipe WebAssembly facial geometry, HVID millimeter glasses sizing, and 12-season OKLab color analysis running locally in browser RAM with zero uploads for local scans ([MIT math lib](https://github.com/soler-yang/facial-geometry-ratios)).
 
 ### Frameworks
 
