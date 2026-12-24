@@ -107,6 +107,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [TheFaceRatio](https://thefaceratio.com/) - Free client-side 478-landmark MediaPipe WebAssembly facial geometry, HVID millimeter glasses sizing, and 12-season OKLab color analysis running locally in browser RAM with zero uploads for local scans ([MIT math lib](https://github.com/soler-yang/facial-geometry-ratios)).
 
 - [Appbooks](https://oktaspot.com/appbooks/) - Turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book with CSV, Xero and QuickBooks exports. Its book engine is a Rust module compiled to WebAssembly that runs in the browser, and report files are not uploaded. Closed source; free for one period at a time.
+- [Watchflank Replay Check](https://watchflank.com/replay-check/) - Free in-browser VALORANT `.vrf` replay analyzer and 2D replay clip exporter whose Rust parser runs as WebAssembly in a Web Worker, with zero uploads.
 
 ### Frameworks
 
