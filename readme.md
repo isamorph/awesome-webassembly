@@ -73,6 +73,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [Wasm3](https://github.com/wasm3/wasm3) - Small, fast WebAssembly interpreter.
 - [Wasmer](https://wasmer.io/) - WebAssembly runtime for desktop, cloud, and edge.
 - [Forkwake](https://github.com/nazeeh111/Forkwake) - Closed local runtime that captures portable JavaScript and WebAssembly continuation cuts at named decisions to branch alternate outcomes.
+- [Krate](https://github.com/incyashraj/krate) - Runtime for desktop apps on Wasmtime: one sandboxed file runs on macOS, Windows and Linux, and opens from a link in the browser.
 
 ### Libraries
 
