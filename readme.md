@@ -112,6 +112,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [FoldBase](https://foldbase.net/fold) - Browser editor for folding paper airplanes, with a geometry kernel in Rust compiled to WebAssembly that works out the layers, mass and balance point of each fold. Free, no account; closed source.
 - [itwalks](https://abdumutalipabay0.github.io/itwalks/) - 3D-printable robot dog shown on a plain static page that runs MuJoCo's official WebAssembly build.
 - [BloodKit](https://github.com/z99wE/BloodKit) - Packages Blood WebAssembly libraries for Node.js and browsers, generates JavaScript and TypeScript bindings, and validates release artifacts.
+- [frameyeet](https://frameyeet.com) - Free in-browser editor that cuts long recordings into vertical shorts, with on-device auto captions running on WebAssembly and WebGPU; no upload, no signup.
 
 ### Frameworks
 
