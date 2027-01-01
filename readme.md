@@ -123,7 +123,7 @@ A curation of WebAssembly resources, projects, and communities.
 ### Games
 
 - [Grainfall](https://github.com/snoopyzak/grainfall) - Falling-sand sandbox written in C++20 and compiled to a 55 KB WebAssembly module, [playable in the browser](https://snoopyzak.itch.io/grainfall).
-- [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - Unofficial ports of old Java phone games with HD art, bug fixes and new content, playable in the browser through Godot's WebAssembly export.
+- [Keypad Era](https://xianliflc.github.io/java_port_games/index.en.html) - Unofficial ports of old Java phone games with HD art, bug fixes and new content, for download on Windows, macOS, Linux and Android or online play through Godot's WebAssembly export.
 
 ## Communities
 
